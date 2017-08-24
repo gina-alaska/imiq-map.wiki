@@ -1,7 +1,7 @@
 How to set up a development environment for [[imiq-map|https://github.com/gina-alaska/imiq-map]].
 These directions should work for linux or macOS
 
-## contents
+## Contents
 * [[Install ruby|https://github.com/gina-alaska/imiq-map/wiki/Development-Setup#install-ruby]]
 * [[Install postgress|https://github.com/gina-alaska/imiq-map/wiki/Development-Setup#install-postgress]]
 * [[Imiq-map setup|https://github.com/gina-alaska/imiq-map/wiki/Development-Setup#imiq-map-setup]]
