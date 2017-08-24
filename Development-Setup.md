@@ -50,4 +50,4 @@ Start up the web service, it should default to port 3000.
 
 To access it with your web browser, use the following URL: http://localhost:3000. 
 
-At this point the map interface should be pointing at the production [[imiq-api|https://github.com/gina-alaska/imiq-api]]. If you want to point to a local development version of the api set the `imiq_api_url` under `development` in [[config/secrets.yml|https://github.com/gina-alaska/imiq-map/blob/master/config/secrets.yml]] to `http://localhost:3001`. You'll then need to set up the [[development api| add link]]
+At this point the map interface should be pointing at the production [[imiq-api|https://github.com/gina-alaska/imiq-api]]. If you want to point to a local development version of the api set the `imiq_api_url` under `development` in [[config/secrets.yml|https://github.com/gina-alaska/imiq-map/blob/master/config/secrets.yml]] to `http://localhost:3001`. You'll then need to set up the [[development api| https://github.com/gina-alaska/imiq-api/wiki/Development-Setup#imiq-api-setup]]
