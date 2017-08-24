@@ -1,4 +1,4 @@
-# How to set up a development environment for [[imiq-map|https://github.com/gina-alaska/imiq-map]]
+How to set up a development environment for [[imiq-map|https://github.com/gina-alaska/imiq-map]].
 These directions should work for linux or macOS
 
 ## contents
