@@ -7,13 +7,13 @@ These directions should work for linux or macOS
 * [[Imiq-map setup|https://github.com/gina-alaska/imiq-map/wiki/Development-Setup#imiq-map-setup]]
 
 ## Install ruby
-Install ruby 2.2.4, it is recommended that you use [[ruby-install|https://github.com/postmodern/ruby-install]] and [[chruby|https://github.com/postmodern/chruby]]. 
+Install ruby 2.3.1, it is recommended that you use [[ruby-install|https://github.com/postmodern/ruby-install]] and [[chruby|https://github.com/postmodern/chruby]]. 
 
-`ruby-install ruby 2.2.4`
+`ruby-install ruby 2.3.1`
 
-`chruby 2.2.4`
+`chruby 2.3.1`
 
-Note: the repo contains a .ruby-version file. If you set up chruby's [[auto switching|https://github.com/postmodern/chruby#auto-switching]] feature ruby 2.2.4 should automatically be set as the ruby version when you cd to the imiq-map directory if ruby 2.2.4 is installed on your system.
+Note: the repo contains a .ruby-version file. If you set up chruby's [[auto switching|https://github.com/postmodern/chruby#auto-switching]] feature ruby 2.3.1 should automatically be set as the ruby version when you cd to the imiq-map directory if ruby 2.3.1 is installed on your system.
 
 
 ## Install postgress
