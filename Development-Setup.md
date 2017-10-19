@@ -32,9 +32,9 @@ Check the ruby version.
 
 `ruby -v` 
 
-If you used ruby-install and chruby it should show that ruby 2.2.4 is the version being used. If you are using those tools and the version is wrong run 
+If you used ruby-install and chruby it should show that ruby 2.3.1 is the version being used. If you are using those tools and the version is wrong run 
 
-`chruby 2.2.4`.
+`chruby 2.3.1`.
 
 Install dependencies
 
